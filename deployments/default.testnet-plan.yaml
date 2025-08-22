@@ -1,0 +1,18 @@
+---
+id: 0
+name: Testnet deployment
+network: testnet
+stacks-node: "https://api.testnet.hiro.so"
+bitcoin-node: "http://blockstack:blockstacksystem@bitcoind.testnet.stacks.co:18332"
+plan:
+  batches:
+    - id: 0
+      transactions:
+        - contract-publish:
+            contract-name: FeeDistributionSystem
+            expected-sender: STCAB6HMZZ3JK9QVG8PTB901AFSEY73P5V6NHNP0
+            cost: 33280
+            path: "contracts\\FeeDistributionSystem.clar"
+            anchor-block-only: true
+            clarity-version: 3
+      epoch: "3.2"
